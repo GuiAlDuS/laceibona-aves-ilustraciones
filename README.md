@@ -67,7 +67,7 @@ the gallery.
 ## Galería · Gallery
 
 <!-- gallery: written by tools/actualizar.py -->
-48 especies, 96 ilustraciones · 48 species, 96 illustrations
+49 especies, 98 ilustraciones · 49 species, 98 illustrations
 
 | | |
 |---|---|
@@ -109,6 +109,7 @@ the gallery.
 | <a href="illustrations/myiozetetes-similis.png"><img src="previews/myiozetetes-similis.webp" height="100" alt=""></a> <a href="illustrations/myiozetetes-similis-2.png"><img src="previews/myiozetetes-similis-2.webp" height="100" alt=""></a> | <i>Myiozetetes similis</i><br>Bienteveo Sociable<br>Social Flycatcher |
 | <a href="illustrations/nyctibius-grandis.png"><img src="previews/nyctibius-grandis.webp" height="100" alt=""></a> <a href="illustrations/nyctibius-grandis-2.png"><img src="previews/nyctibius-grandis-2.webp" height="100" alt=""></a> | <i>Nyctibius grandis</i><br>Nictibio Grande<br>Great Potoo |
 | <a href="illustrations/nyctidromus-albicollis.png"><img src="previews/nyctidromus-albicollis.webp" height="100" alt=""></a> <a href="illustrations/nyctidromus-albicollis-2.png"><img src="previews/nyctidromus-albicollis-2.webp" height="100" alt=""></a> | <i>Nyctidromus albicollis</i><br>Chotacabras Pauraque<br>Common Pauraque |
+| <a href="illustrations/pachysylvia-decurtata.png"><img src="previews/pachysylvia-decurtata.webp" height="100" alt=""></a> <a href="illustrations/pachysylvia-decurtata-2.png"><img src="previews/pachysylvia-decurtata-2.webp" height="100" alt=""></a> | <i>Pachysylvia decurtata</i><br>Verdillo Menor<br>Lesser Greenlet |
 | <a href="illustrations/peucaea-ruficauda.png"><img src="previews/peucaea-ruficauda.webp" height="100" alt=""></a> <a href="illustrations/peucaea-ruficauda-2.png"><img src="previews/peucaea-ruficauda-2.webp" height="100" alt=""></a> | <i>Peucaea ruficauda</i><br>Chingolo Cabecilistado<br>Stripe-headed Sparrow |
 | <a href="illustrations/pitangus-sulphuratus.png"><img src="previews/pitangus-sulphuratus.webp" height="100" alt=""></a> <a href="illustrations/pitangus-sulphuratus-2.png"><img src="previews/pitangus-sulphuratus-2.webp" height="100" alt=""></a> | <i>Pitangus sulphuratus</i><br>Bienteveo Común<br>Great Kiskadee |
 | <a href="illustrations/pulsatrix-perspicillata.png"><img src="previews/pulsatrix-perspicillata.webp" height="100" alt=""></a> <a href="illustrations/pulsatrix-perspicillata-2.png"><img src="previews/pulsatrix-perspicillata-2.webp" height="100" alt=""></a> | <i>Pulsatrix perspicillata</i><br>Lechuzón de Anteojos<br>Spectacled Owl |
