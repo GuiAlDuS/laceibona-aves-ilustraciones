@@ -67,7 +67,7 @@ the gallery.
 ## Galería · Gallery
 
 <!-- gallery: written by tools/actualizar.py -->
-49 especies, 98 ilustraciones · 49 species, 98 illustrations
+50 especies, 100 ilustraciones · 50 species, 100 illustrations
 
 | | |
 |---|---|
@@ -86,6 +86,7 @@ the gallery.
 | <a href="illustrations/colinus-cristatus.png"><img src="previews/colinus-cristatus.webp" height="100" alt=""></a> <a href="illustrations/colinus-cristatus-2.png"><img src="previews/colinus-cristatus-2.webp" height="100" alt=""></a> | <i>Colinus cristatus</i><br>Colín Crestudo<br>Crested Bobwhite |
 | <a href="illustrations/columbina-inca.png"><img src="previews/columbina-inca.webp" height="100" alt=""></a> <a href="illustrations/columbina-inca-2.png"><img src="previews/columbina-inca-2.webp" height="100" alt=""></a> | <i>Columbina inca</i><br>Tortolita Mexicana<br>Inca Dove |
 | <a href="illustrations/contopus-cinereus.png"><img src="previews/contopus-cinereus.webp" height="100" alt=""></a> <a href="illustrations/contopus-cinereus-2.png"><img src="previews/contopus-cinereus-2.webp" height="100" alt=""></a> | <i>Contopus cinereus</i><br>Pibí Tropical<br>Tropical Pewee |
+| <a href="illustrations/crypturellus-soui.png"><img src="previews/crypturellus-soui.webp" height="100" alt=""></a> <a href="illustrations/crypturellus-soui-2.png"><img src="previews/crypturellus-soui-2.webp" height="100" alt=""></a> | <i>Crypturellus soui</i><br>Tinamú Chico<br>Little Tinamou |
 | <a href="illustrations/dromococcyx-phasianellus.png"><img src="previews/dromococcyx-phasianellus.webp" height="100" alt=""></a> <a href="illustrations/dromococcyx-phasianellus-2.png"><img src="previews/dromococcyx-phasianellus-2.webp" height="100" alt=""></a> | <i>Dromococcyx phasianellus</i><br>Cuclillo Faisán<br>Pheasant Cuckoo |
 | <a href="illustrations/dryocopus-lineatus.png"><img src="previews/dryocopus-lineatus.webp" height="100" alt=""></a> <a href="illustrations/dryocopus-lineatus-2.png"><img src="previews/dryocopus-lineatus-2.webp" height="100" alt=""></a> | <i>Dryocopus lineatus</i><br>Picamaderos Listado<br>Lineated Woodpecker |
 | <a href="illustrations/empidonax-flaviventris.png"><img src="previews/empidonax-flaviventris.webp" height="100" alt=""></a> <a href="illustrations/empidonax-flaviventris-2.png"><img src="previews/empidonax-flaviventris-2.webp" height="100" alt=""></a> | <i>Empidonax flaviventris</i><br>Mosquero Ventriamarillo<br>Yellow-bellied Flycatcher |
