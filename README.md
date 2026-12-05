@@ -67,7 +67,7 @@ the gallery.
 ## Galería · Gallery
 
 <!-- gallery: written by tools/actualizar.py -->
-52 especies, 104 ilustraciones · 52 species, 104 illustrations
+53 especies, 106 ilustraciones · 53 species, 106 illustrations
 
 | | |
 |---|---|
@@ -76,6 +76,7 @@ the gallery.
 | <a href="illustrations/ara-macao.png"><img src="previews/ara-macao.webp" height="100" alt=""></a> <a href="illustrations/ara-macao-2.png"><img src="previews/ara-macao-2.webp" height="100" alt=""></a> | <i>Ara macao</i><br>Guacamayo Macao<br>Scarlet Macaw |
 | <a href="illustrations/aulacorhynchus-prasinus.png"><img src="previews/aulacorhynchus-prasinus.webp" height="100" alt=""></a> <a href="illustrations/aulacorhynchus-prasinus-2.png"><img src="previews/aulacorhynchus-prasinus-2.webp" height="100" alt=""></a> | <i>Aulacorhynchus prasinus</i><br>Tucanete Esmeralda<br>Northern Emerald-Toucanet |
 | <a href="illustrations/baryphthengus-martii.png"><img src="previews/baryphthengus-martii.webp" height="100" alt=""></a> <a href="illustrations/baryphthengus-martii-2.png"><img src="previews/baryphthengus-martii-2.webp" height="100" alt=""></a> | <i>Baryphthengus martii</i><br>Momoto Yeruvá Occidental<br>Rufous Motmot |
+| <a href="illustrations/botaurus-exilis.png"><img src="previews/botaurus-exilis.webp" height="100" alt=""></a> <a href="illustrations/botaurus-exilis-2.png"><img src="previews/botaurus-exilis-2.webp" height="100" alt=""></a> | <i>Botaurus exilis</i><br>Avetorillo Americano<br>Least Bittern |
 | <a href="illustrations/brotogeris-jugularis.png"><img src="previews/brotogeris-jugularis.webp" height="100" alt=""></a> <a href="illustrations/brotogeris-jugularis-2.png"><img src="previews/brotogeris-jugularis-2.webp" height="100" alt=""></a> | <i>Brotogeris jugularis</i><br>Catita Churica<br>Orange-chinned Parakeet |
 | <a href="illustrations/buteo-brachyurus.png"><img src="previews/buteo-brachyurus.webp" height="100" alt=""></a> <a href="illustrations/buteo-brachyurus-2.png"><img src="previews/buteo-brachyurus-2.webp" height="100" alt=""></a> | <i>Buteo brachyurus</i><br>Busardo Colicorto<br>Short-tailed Hawk |
 | <a href="illustrations/camptostoma-imberbe.png"><img src="previews/camptostoma-imberbe.webp" height="100" alt=""></a> <a href="illustrations/camptostoma-imberbe-2.png"><img src="previews/camptostoma-imberbe-2.webp" height="100" alt=""></a> | <i>Camptostoma imberbe</i><br>Mosquerito Imberbe<br>Northern Beardless-Tyrannulet |

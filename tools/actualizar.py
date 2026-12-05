@@ -35,7 +35,7 @@ PREVIEW_HEIGHT = 200
 EN_URL = "https://raw.githubusercontent.com/adamoberley/HABirdDashboard/HABirdDashboard/avian/scripts/labels.txt"
 ES_URL = "https://raw.githubusercontent.com/Twarner491/AvianVisitors/main/model/l18n/labels_es.json"
 # File name -> the name BirdNET uses, where they differ.
-BIRDNET_NAME = {"Strix virgata": "Ciccaba virgata"}
+BIRDNET_NAME = {"Strix virgata": "Ciccaba virgata", "Botaurus exilis": "Ixobrychus exilis"}
 # Names BirdNET's lists lack.
 FIXED = {"Strix virgata": ("Mottled Owl", "Cárabo Café")}
 
