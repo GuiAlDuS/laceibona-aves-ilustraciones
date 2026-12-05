@@ -67,7 +67,7 @@ the gallery.
 ## Galería · Gallery
 
 <!-- gallery: written by tools/actualizar.py -->
-50 especies, 100 ilustraciones · 50 species, 100 illustrations
+52 especies, 104 ilustraciones · 52 species, 104 illustrations
 
 | | |
 |---|---|
@@ -86,6 +86,7 @@ the gallery.
 | <a href="illustrations/colinus-cristatus.png"><img src="previews/colinus-cristatus.webp" height="100" alt=""></a> <a href="illustrations/colinus-cristatus-2.png"><img src="previews/colinus-cristatus-2.webp" height="100" alt=""></a> | <i>Colinus cristatus</i><br>Colín Crestudo<br>Crested Bobwhite |
 | <a href="illustrations/columbina-inca.png"><img src="previews/columbina-inca.webp" height="100" alt=""></a> <a href="illustrations/columbina-inca-2.png"><img src="previews/columbina-inca-2.webp" height="100" alt=""></a> | <i>Columbina inca</i><br>Tortolita Mexicana<br>Inca Dove |
 | <a href="illustrations/contopus-cinereus.png"><img src="previews/contopus-cinereus.webp" height="100" alt=""></a> <a href="illustrations/contopus-cinereus-2.png"><img src="previews/contopus-cinereus-2.webp" height="100" alt=""></a> | <i>Contopus cinereus</i><br>Pibí Tropical<br>Tropical Pewee |
+| <a href="illustrations/contopus-sordidulus.png"><img src="previews/contopus-sordidulus.webp" height="100" alt=""></a> <a href="illustrations/contopus-sordidulus-2.png"><img src="previews/contopus-sordidulus-2.webp" height="100" alt=""></a> | <i>Contopus sordidulus</i><br>Pibí Occidental<br>Western Wood-Pewee |
 | <a href="illustrations/crypturellus-soui.png"><img src="previews/crypturellus-soui.webp" height="100" alt=""></a> <a href="illustrations/crypturellus-soui-2.png"><img src="previews/crypturellus-soui-2.webp" height="100" alt=""></a> | <i>Crypturellus soui</i><br>Tinamú Chico<br>Little Tinamou |
 | <a href="illustrations/dromococcyx-phasianellus.png"><img src="previews/dromococcyx-phasianellus.webp" height="100" alt=""></a> <a href="illustrations/dromococcyx-phasianellus-2.png"><img src="previews/dromococcyx-phasianellus-2.webp" height="100" alt=""></a> | <i>Dromococcyx phasianellus</i><br>Cuclillo Faisán<br>Pheasant Cuckoo |
 | <a href="illustrations/dryocopus-lineatus.png"><img src="previews/dryocopus-lineatus.webp" height="100" alt=""></a> <a href="illustrations/dryocopus-lineatus-2.png"><img src="previews/dryocopus-lineatus-2.webp" height="100" alt=""></a> | <i>Dryocopus lineatus</i><br>Picamaderos Listado<br>Lineated Woodpecker |
@@ -113,6 +114,7 @@ the gallery.
 | <a href="illustrations/pachysylvia-decurtata.png"><img src="previews/pachysylvia-decurtata.webp" height="100" alt=""></a> <a href="illustrations/pachysylvia-decurtata-2.png"><img src="previews/pachysylvia-decurtata-2.webp" height="100" alt=""></a> | <i>Pachysylvia decurtata</i><br>Verdillo Menor<br>Lesser Greenlet |
 | <a href="illustrations/peucaea-ruficauda.png"><img src="previews/peucaea-ruficauda.webp" height="100" alt=""></a> <a href="illustrations/peucaea-ruficauda-2.png"><img src="previews/peucaea-ruficauda-2.webp" height="100" alt=""></a> | <i>Peucaea ruficauda</i><br>Chingolo Cabecilistado<br>Stripe-headed Sparrow |
 | <a href="illustrations/pitangus-sulphuratus.png"><img src="previews/pitangus-sulphuratus.webp" height="100" alt=""></a> <a href="illustrations/pitangus-sulphuratus-2.png"><img src="previews/pitangus-sulphuratus-2.webp" height="100" alt=""></a> | <i>Pitangus sulphuratus</i><br>Bienteveo Común<br>Great Kiskadee |
+| <a href="illustrations/psarocolius-montezuma.png"><img src="previews/psarocolius-montezuma.webp" height="100" alt=""></a> <a href="illustrations/psarocolius-montezuma-2.png"><img src="previews/psarocolius-montezuma-2.webp" height="100" alt=""></a> | <i>Psarocolius montezuma</i><br>Cacique de Moctezuma<br>Montezuma Oropendola |
 | <a href="illustrations/pulsatrix-perspicillata.png"><img src="previews/pulsatrix-perspicillata.webp" height="100" alt=""></a> <a href="illustrations/pulsatrix-perspicillata-2.png"><img src="previews/pulsatrix-perspicillata-2.webp" height="100" alt=""></a> | <i>Pulsatrix perspicillata</i><br>Lechuzón de Anteojos<br>Spectacled Owl |
 | <a href="illustrations/saltator-striatipectus.png"><img src="previews/saltator-striatipectus.webp" height="100" alt=""></a> <a href="illustrations/saltator-striatipectus-2.png"><img src="previews/saltator-striatipectus-2.webp" height="100" alt=""></a> | <i>Saltator striatipectus</i><br>Pepitero Listado<br>Streaked Saltator |
 | <a href="illustrations/strix-virgata.png"><img src="previews/strix-virgata.webp" height="100" alt=""></a> <a href="illustrations/strix-virgata-2.png"><img src="previews/strix-virgata-2.webp" height="100" alt=""></a> | <i>Strix virgata</i><br>Cárabo Café<br>Mottled Owl |
