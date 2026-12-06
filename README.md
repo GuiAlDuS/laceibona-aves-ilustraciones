@@ -67,7 +67,7 @@ the gallery.
 ## Galería · Gallery
 
 <!-- gallery: written by tools/actualizar.py -->
-53 especies, 106 ilustraciones · 53 species, 106 illustrations
+54 especies, 108 ilustraciones · 54 species, 108 illustrations
 
 | | |
 |---|---|
@@ -114,6 +114,7 @@ the gallery.
 | <a href="illustrations/nyctidromus-albicollis.png"><img src="previews/nyctidromus-albicollis.webp" height="100" alt=""></a> <a href="illustrations/nyctidromus-albicollis-2.png"><img src="previews/nyctidromus-albicollis-2.webp" height="100" alt=""></a> | <i>Nyctidromus albicollis</i><br>Chotacabras Pauraque<br>Common Pauraque |
 | <a href="illustrations/pachysylvia-decurtata.png"><img src="previews/pachysylvia-decurtata.webp" height="100" alt=""></a> <a href="illustrations/pachysylvia-decurtata-2.png"><img src="previews/pachysylvia-decurtata-2.webp" height="100" alt=""></a> | <i>Pachysylvia decurtata</i><br>Verdillo Menor<br>Lesser Greenlet |
 | <a href="illustrations/peucaea-ruficauda.png"><img src="previews/peucaea-ruficauda.webp" height="100" alt=""></a> <a href="illustrations/peucaea-ruficauda-2.png"><img src="previews/peucaea-ruficauda-2.webp" height="100" alt=""></a> | <i>Peucaea ruficauda</i><br>Chingolo Cabecilistado<br>Stripe-headed Sparrow |
+| <a href="illustrations/piaya-cayana.png"><img src="previews/piaya-cayana.webp" height="100" alt=""></a> <a href="illustrations/piaya-cayana-2.png"><img src="previews/piaya-cayana-2.webp" height="100" alt=""></a> | <i>Piaya cayana</i><br>Cuco Ardilla Común<br>Squirrel Cuckoo |
 | <a href="illustrations/pitangus-sulphuratus.png"><img src="previews/pitangus-sulphuratus.webp" height="100" alt=""></a> <a href="illustrations/pitangus-sulphuratus-2.png"><img src="previews/pitangus-sulphuratus-2.webp" height="100" alt=""></a> | <i>Pitangus sulphuratus</i><br>Bienteveo Común<br>Great Kiskadee |
 | <a href="illustrations/psarocolius-montezuma.png"><img src="previews/psarocolius-montezuma.webp" height="100" alt=""></a> <a href="illustrations/psarocolius-montezuma-2.png"><img src="previews/psarocolius-montezuma-2.webp" height="100" alt=""></a> | <i>Psarocolius montezuma</i><br>Cacique de Moctezuma<br>Montezuma Oropendola |
 | <a href="illustrations/pulsatrix-perspicillata.png"><img src="previews/pulsatrix-perspicillata.webp" height="100" alt=""></a> <a href="illustrations/pulsatrix-perspicillata-2.png"><img src="previews/pulsatrix-perspicillata-2.webp" height="100" alt=""></a> | <i>Pulsatrix perspicillata</i><br>Lechuzón de Anteojos<br>Spectacled Owl |
