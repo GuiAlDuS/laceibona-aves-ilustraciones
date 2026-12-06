@@ -67,7 +67,7 @@ the gallery.
 ## Galería · Gallery
 
 <!-- gallery: written by tools/actualizar.py -->
-54 especies, 108 ilustraciones · 54 species, 108 illustrations
+55 especies, 110 ilustraciones · 55 species, 110 illustrations
 
 | | |
 |---|---|
@@ -84,6 +84,7 @@ the gallery.
 | <a href="illustrations/cantorchilus-modestus.png"><img src="previews/cantorchilus-modestus.webp" height="100" alt=""></a> <a href="illustrations/cantorchilus-modestus-2.png"><img src="previews/cantorchilus-modestus-2.webp" height="100" alt=""></a> | <i>Cantorchilus modestus</i><br>Cucarachero Modesto<br>Cabanis's Wren |
 | <a href="illustrations/chiroxiphia-linearis.png"><img src="previews/chiroxiphia-linearis.webp" height="100" alt=""></a> <a href="illustrations/chiroxiphia-linearis-2.png"><img src="previews/chiroxiphia-linearis-2.webp" height="100" alt=""></a> | <i>Chiroxiphia linearis</i><br>Saltarín Colilargo<br>Long-tailed Manakin |
 | <a href="illustrations/claravis-pretiosa.png"><img src="previews/claravis-pretiosa.webp" height="100" alt=""></a> <a href="illustrations/claravis-pretiosa-2.png"><img src="previews/claravis-pretiosa-2.webp" height="100" alt=""></a> | <i>Claravis pretiosa</i><br>Tortolita Azulada<br>Blue Ground Dove |
+| <a href="illustrations/coccyzus-erythropthalmus.png"><img src="previews/coccyzus-erythropthalmus.webp" height="100" alt=""></a> <a href="illustrations/coccyzus-erythropthalmus-2.png"><img src="previews/coccyzus-erythropthalmus-2.webp" height="100" alt=""></a> | <i>Coccyzus erythropthalmus</i><br>Cuclillo Piquinegro<br>Black-billed Cuckoo |
 | <a href="illustrations/colinus-cristatus.png"><img src="previews/colinus-cristatus.webp" height="100" alt=""></a> <a href="illustrations/colinus-cristatus-2.png"><img src="previews/colinus-cristatus-2.webp" height="100" alt=""></a> | <i>Colinus cristatus</i><br>Colín Crestudo<br>Crested Bobwhite |
 | <a href="illustrations/columbina-inca.png"><img src="previews/columbina-inca.webp" height="100" alt=""></a> <a href="illustrations/columbina-inca-2.png"><img src="previews/columbina-inca-2.webp" height="100" alt=""></a> | <i>Columbina inca</i><br>Tortolita Mexicana<br>Inca Dove |
 | <a href="illustrations/contopus-cinereus.png"><img src="previews/contopus-cinereus.webp" height="100" alt=""></a> <a href="illustrations/contopus-cinereus-2.png"><img src="previews/contopus-cinereus-2.webp" height="100" alt=""></a> | <i>Contopus cinereus</i><br>Pibí Tropical<br>Tropical Pewee |
