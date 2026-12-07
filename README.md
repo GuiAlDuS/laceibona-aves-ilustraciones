@@ -67,7 +67,7 @@ the gallery.
 ## Galería · Gallery
 
 <!-- gallery: written by tools/actualizar.py -->
-55 especies, 110 ilustraciones · 55 species, 110 illustrations
+58 especies, 115 ilustraciones · 58 species, 115 illustrations
 
 | | |
 |---|---|
@@ -79,6 +79,7 @@ the gallery.
 | <a href="illustrations/botaurus-exilis.png"><img src="previews/botaurus-exilis.webp" height="100" alt=""></a> <a href="illustrations/botaurus-exilis-2.png"><img src="previews/botaurus-exilis-2.webp" height="100" alt=""></a> | <i>Botaurus exilis</i><br>Avetorillo Americano<br>Least Bittern |
 | <a href="illustrations/brotogeris-jugularis.png"><img src="previews/brotogeris-jugularis.webp" height="100" alt=""></a> <a href="illustrations/brotogeris-jugularis-2.png"><img src="previews/brotogeris-jugularis-2.webp" height="100" alt=""></a> | <i>Brotogeris jugularis</i><br>Catita Churica<br>Orange-chinned Parakeet |
 | <a href="illustrations/buteo-brachyurus.png"><img src="previews/buteo-brachyurus.webp" height="100" alt=""></a> <a href="illustrations/buteo-brachyurus-2.png"><img src="previews/buteo-brachyurus-2.webp" height="100" alt=""></a> | <i>Buteo brachyurus</i><br>Busardo Colicorto<br>Short-tailed Hawk |
+| <a href="illustrations/calidris-bairdii.png"><img src="previews/calidris-bairdii.webp" height="100" alt=""></a> <a href="illustrations/calidris-bairdii-2.png"><img src="previews/calidris-bairdii-2.webp" height="100" alt=""></a> | <i>Calidris bairdii</i><br>Correlimos de Baird<br>Baird's Sandpiper |
 | <a href="illustrations/camptostoma-imberbe.png"><img src="previews/camptostoma-imberbe.webp" height="100" alt=""></a> <a href="illustrations/camptostoma-imberbe-2.png"><img src="previews/camptostoma-imberbe-2.webp" height="100" alt=""></a> | <i>Camptostoma imberbe</i><br>Mosquerito Imberbe<br>Northern Beardless-Tyrannulet |
 | <a href="illustrations/campylorhynchus-rufinucha.png"><img src="previews/campylorhynchus-rufinucha.webp" height="100" alt=""></a> <a href="illustrations/campylorhynchus-rufinucha-2.png"><img src="previews/campylorhynchus-rufinucha-2.webp" height="100" alt=""></a> | <i>Campylorhynchus rufinucha</i><br>Cucarachero Nuquirrufo<br>Rufous-naped Wren |
 | <a href="illustrations/cantorchilus-modestus.png"><img src="previews/cantorchilus-modestus.webp" height="100" alt=""></a> <a href="illustrations/cantorchilus-modestus-2.png"><img src="previews/cantorchilus-modestus-2.webp" height="100" alt=""></a> | <i>Cantorchilus modestus</i><br>Cucarachero Modesto<br>Cabanis's Wren |
@@ -121,9 +122,11 @@ the gallery.
 | <a href="illustrations/pulsatrix-perspicillata.png"><img src="previews/pulsatrix-perspicillata.webp" height="100" alt=""></a> <a href="illustrations/pulsatrix-perspicillata-2.png"><img src="previews/pulsatrix-perspicillata-2.webp" height="100" alt=""></a> | <i>Pulsatrix perspicillata</i><br>Lechuzón de Anteojos<br>Spectacled Owl |
 | <a href="illustrations/saltator-striatipectus.png"><img src="previews/saltator-striatipectus.webp" height="100" alt=""></a> <a href="illustrations/saltator-striatipectus-2.png"><img src="previews/saltator-striatipectus-2.webp" height="100" alt=""></a> | <i>Saltator striatipectus</i><br>Pepitero Listado<br>Streaked Saltator |
 | <a href="illustrations/strix-virgata.png"><img src="previews/strix-virgata.webp" height="100" alt=""></a> <a href="illustrations/strix-virgata-2.png"><img src="previews/strix-virgata-2.webp" height="100" alt=""></a> | <i>Strix virgata</i><br>Cárabo Café<br>Mottled Owl |
+| <a href="illustrations/thamnophilus-doliatus.png"><img src="previews/thamnophilus-doliatus.webp" height="100" alt=""></a> <a href="illustrations/thamnophilus-doliatus-2.png"><img src="previews/thamnophilus-doliatus-2.webp" height="100" alt=""></a> | <i>Thamnophilus doliatus</i><br>Batará Barrado<br>Barred Antshrike |
 | <a href="illustrations/thraupis-episcopus.png"><img src="previews/thraupis-episcopus.webp" height="100" alt=""></a> <a href="illustrations/thraupis-episcopus-2.png"><img src="previews/thraupis-episcopus-2.webp" height="100" alt=""></a> | <i>Thraupis episcopus</i><br>Tangara Azuleja<br>Blue-gray Tanager |
 | <a href="illustrations/trogon-caligatus.png"><img src="previews/trogon-caligatus.webp" height="100" alt=""></a> <a href="illustrations/trogon-caligatus-2.png"><img src="previews/trogon-caligatus-2.webp" height="100" alt=""></a> | <i>Trogon caligatus</i><br>Trogón Violáceo Norteño<br>Gartered Trogon |
 | <a href="illustrations/trogon-melanocephalus.png"><img src="previews/trogon-melanocephalus.webp" height="100" alt=""></a> <a href="illustrations/trogon-melanocephalus-2.png"><img src="previews/trogon-melanocephalus-2.webp" height="100" alt=""></a> | <i>Trogon melanocephalus</i><br>Trogón Cabecinegro<br>Black-headed Trogon |
 | <a href="illustrations/turdus-grayi.png"><img src="previews/turdus-grayi.webp" height="100" alt=""></a> <a href="illustrations/turdus-grayi-2.png"><img src="previews/turdus-grayi-2.webp" height="100" alt=""></a> | <i>Turdus grayi</i><br>Zorzal Pardo<br>Clay-colored Thrush |
 | <a href="illustrations/tyrannus-melancholicus.png"><img src="previews/tyrannus-melancholicus.webp" height="100" alt=""></a> <a href="illustrations/tyrannus-melancholicus-2.png"><img src="previews/tyrannus-melancholicus-2.webp" height="100" alt=""></a> | <i>Tyrannus melancholicus</i><br>Tirano Melancólico<br>Tropical Kingbird |
+| <a href="illustrations/tyto-alba-2.png"><img src="previews/tyto-alba-2.webp" height="100" alt=""></a> | <i>Tyto alba</i><br>Lechuza Común<br>Barn Owl |
 <!-- /gallery -->
