@@ -67,7 +67,7 @@ the gallery.
 ## Galería · Gallery
 
 <!-- gallery: written by tools/actualizar.py -->
-58 especies, 115 ilustraciones · 58 species, 115 illustrations
+59 especies, 117 ilustraciones · 59 species, 117 illustrations
 
 | | |
 |---|---|
@@ -103,6 +103,7 @@ the gallery.
 | <a href="illustrations/leptotila-verreauxi.png"><img src="previews/leptotila-verreauxi.webp" height="100" alt=""></a> <a href="illustrations/leptotila-verreauxi-2.png"><img src="previews/leptotila-verreauxi-2.webp" height="100" alt=""></a> | <i>Leptotila verreauxi</i><br>Paloma Montaraz Común<br>White-tipped Dove |
 | <a href="illustrations/lophostrix-cristata.png"><img src="previews/lophostrix-cristata.webp" height="100" alt=""></a> <a href="illustrations/lophostrix-cristata-2.png"><img src="previews/lophostrix-cristata-2.webp" height="100" alt=""></a> | <i>Lophostrix cristata</i><br>Búho Corniblanco<br>Crested Owl |
 | <a href="illustrations/megarynchus-pitangua.png"><img src="previews/megarynchus-pitangua.webp" height="100" alt=""></a> <a href="illustrations/megarynchus-pitangua-2.png"><img src="previews/megarynchus-pitangua-2.webp" height="100" alt=""></a> | <i>Megarynchus pitangua</i><br>Bienteveo Pitanguá<br>Boat-billed Flycatcher |
+| <a href="illustrations/megascops-choliba.png"><img src="previews/megascops-choliba.webp" height="100" alt=""></a> <a href="illustrations/megascops-choliba-2.png"><img src="previews/megascops-choliba-2.webp" height="100" alt=""></a> | <i>Megascops choliba</i><br>Autillo Chóliba<br>Tropical Screech-Owl |
 | <a href="illustrations/megascops-cooperi.png"><img src="previews/megascops-cooperi.webp" height="100" alt=""></a> <a href="illustrations/megascops-cooperi-2.png"><img src="previews/megascops-cooperi-2.webp" height="100" alt=""></a> | <i>Megascops cooperi</i><br>Autillo de Manglar<br>Pacific Screech-Owl |
 | <a href="illustrations/melanerpes-hoffmannii.png"><img src="previews/melanerpes-hoffmannii.webp" height="100" alt=""></a> <a href="illustrations/melanerpes-hoffmannii-2.png"><img src="previews/melanerpes-hoffmannii-2.webp" height="100" alt=""></a> | <i>Melanerpes hoffmannii</i><br>Carpintero de Hoffmann<br>Hoffmann's Woodpecker |
 | <a href="illustrations/melanerpes-rubricapillus.png"><img src="previews/melanerpes-rubricapillus.webp" height="100" alt=""></a> <a href="illustrations/melanerpes-rubricapillus-2.png"><img src="previews/melanerpes-rubricapillus-2.webp" height="100" alt=""></a> | <i>Melanerpes rubricapillus</i><br>Carpintero Coronirrojo<br>Red-crowned Woodpecker |
