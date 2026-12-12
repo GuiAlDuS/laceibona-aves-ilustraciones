@@ -67,7 +67,7 @@ the gallery.
 ## Galería · Gallery
 
 <!-- gallery: written by tools/actualizar.py -->
-60 especies, 119 ilustraciones · 60 species, 119 illustrations
+61 especies, 121 ilustraciones · 61 species, 121 illustrations
 
 | | |
 |---|---|
@@ -122,6 +122,7 @@ the gallery.
 | <a href="illustrations/pitangus-sulphuratus.png"><img src="previews/pitangus-sulphuratus.webp" height="100" alt=""></a> <a href="illustrations/pitangus-sulphuratus-2.png"><img src="previews/pitangus-sulphuratus-2.webp" height="100" alt=""></a> | <i>Pitangus sulphuratus</i><br>Bienteveo Común<br>Great Kiskadee |
 | <a href="illustrations/psarocolius-montezuma.png"><img src="previews/psarocolius-montezuma.webp" height="100" alt=""></a> <a href="illustrations/psarocolius-montezuma-2.png"><img src="previews/psarocolius-montezuma-2.webp" height="100" alt=""></a> | <i>Psarocolius montezuma</i><br>Cacique de Moctezuma<br>Montezuma Oropendola |
 | <a href="illustrations/pulsatrix-perspicillata.png"><img src="previews/pulsatrix-perspicillata.webp" height="100" alt=""></a> <a href="illustrations/pulsatrix-perspicillata-2.png"><img src="previews/pulsatrix-perspicillata-2.webp" height="100" alt=""></a> | <i>Pulsatrix perspicillata</i><br>Lechuzón de Anteojos<br>Spectacled Owl |
+| <a href="illustrations/pyrocephalus-rubinus.png"><img src="previews/pyrocephalus-rubinus.webp" height="100" alt=""></a> <a href="illustrations/pyrocephalus-rubinus-2.png"><img src="previews/pyrocephalus-rubinus-2.webp" height="100" alt=""></a> | <i>Pyrocephalus rubinus</i><br>Mosquero Cardenal<br>Vermilion Flycatcher |
 | <a href="illustrations/saltator-striatipectus.png"><img src="previews/saltator-striatipectus.webp" height="100" alt=""></a> <a href="illustrations/saltator-striatipectus-2.png"><img src="previews/saltator-striatipectus-2.webp" height="100" alt=""></a> | <i>Saltator striatipectus</i><br>Pepitero Listado<br>Streaked Saltator |
 | <a href="illustrations/strix-virgata.png"><img src="previews/strix-virgata.webp" height="100" alt=""></a> <a href="illustrations/strix-virgata-2.png"><img src="previews/strix-virgata-2.webp" height="100" alt=""></a> | <i>Strix virgata</i><br>Cárabo Café<br>Mottled Owl |
 | <a href="illustrations/thamnophilus-doliatus.png"><img src="previews/thamnophilus-doliatus.webp" height="100" alt=""></a> <a href="illustrations/thamnophilus-doliatus-2.png"><img src="previews/thamnophilus-doliatus-2.webp" height="100" alt=""></a> | <i>Thamnophilus doliatus</i><br>Batará Barrado<br>Barred Antshrike |
