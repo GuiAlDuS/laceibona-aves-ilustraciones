@@ -67,7 +67,7 @@ the gallery.
 ## Galería · Gallery
 
 <!-- gallery: written by tools/actualizar.py -->
-59 especies, 117 ilustraciones · 59 species, 117 illustrations
+60 especies, 119 ilustraciones · 60 species, 119 illustrations
 
 | | |
 |---|---|
@@ -94,6 +94,7 @@ the gallery.
 | <a href="illustrations/dromococcyx-phasianellus.png"><img src="previews/dromococcyx-phasianellus.webp" height="100" alt=""></a> <a href="illustrations/dromococcyx-phasianellus-2.png"><img src="previews/dromococcyx-phasianellus-2.webp" height="100" alt=""></a> | <i>Dromococcyx phasianellus</i><br>Cuclillo Faisán<br>Pheasant Cuckoo |
 | <a href="illustrations/dryocopus-lineatus.png"><img src="previews/dryocopus-lineatus.webp" height="100" alt=""></a> <a href="illustrations/dryocopus-lineatus-2.png"><img src="previews/dryocopus-lineatus-2.webp" height="100" alt=""></a> | <i>Dryocopus lineatus</i><br>Picamaderos Listado<br>Lineated Woodpecker |
 | <a href="illustrations/empidonax-flaviventris.png"><img src="previews/empidonax-flaviventris.webp" height="100" alt=""></a> <a href="illustrations/empidonax-flaviventris-2.png"><img src="previews/empidonax-flaviventris-2.webp" height="100" alt=""></a> | <i>Empidonax flaviventris</i><br>Mosquero Ventriamarillo<br>Yellow-bellied Flycatcher |
+| <a href="illustrations/eumomota-superciliosa.png"><img src="previews/eumomota-superciliosa.webp" height="100" alt=""></a> <a href="illustrations/eumomota-superciliosa-2.png"><img src="previews/eumomota-superciliosa-2.webp" height="100" alt=""></a> | <i>Eumomota superciliosa</i><br>Momoto Cejiazul<br>Turquoise-browed Motmot |
 | <a href="illustrations/euphonia-affinis.png"><img src="previews/euphonia-affinis.webp" height="100" alt=""></a> <a href="illustrations/euphonia-affinis-2.png"><img src="previews/euphonia-affinis-2.webp" height="100" alt=""></a> | <i>Euphonia affinis</i><br>Eufonia Matorralera<br>Scrub Euphonia |
 | <a href="illustrations/euphonia-hirundinacea.png"><img src="previews/euphonia-hirundinacea.webp" height="100" alt=""></a> <a href="illustrations/euphonia-hirundinacea-2.png"><img src="previews/euphonia-hirundinacea-2.webp" height="100" alt=""></a> | <i>Euphonia hirundinacea</i><br>Eufonia Gorjiamarilla<br>Yellow-throated Euphonia |
 | <a href="illustrations/eupsittula-canicularis.png"><img src="previews/eupsittula-canicularis.webp" height="100" alt=""></a> <a href="illustrations/eupsittula-canicularis-2.png"><img src="previews/eupsittula-canicularis-2.webp" height="100" alt=""></a> | <i>Eupsittula canicularis</i><br>Aratinga Frentinaranja<br>Orange-fronted Parakeet |
