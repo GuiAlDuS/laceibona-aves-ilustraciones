@@ -67,7 +67,7 @@ the gallery.
 ## Galería · Gallery
 
 <!-- gallery: written by tools/actualizar.py -->
-61 especies, 121 ilustraciones · 61 species, 121 illustrations
+62 especies, 123 ilustraciones · 62 species, 123 illustrations
 
 | | |
 |---|---|
@@ -100,6 +100,7 @@ the gallery.
 | <a href="illustrations/eupsittula-canicularis.png"><img src="previews/eupsittula-canicularis.webp" height="100" alt=""></a> <a href="illustrations/eupsittula-canicularis-2.png"><img src="previews/eupsittula-canicularis-2.webp" height="100" alt=""></a> | <i>Eupsittula canicularis</i><br>Aratinga Frentinaranja<br>Orange-fronted Parakeet |
 | <a href="illustrations/glaucidium-brasilianum.png"><img src="previews/glaucidium-brasilianum.webp" height="100" alt=""></a> <a href="illustrations/glaucidium-brasilianum-2.png"><img src="previews/glaucidium-brasilianum-2.webp" height="100" alt=""></a> | <i>Glaucidium brasilianum</i><br>Mochuelo Caburé<br>Ferruginous Pygmy-Owl |
 | <a href="illustrations/herpetotheres-cachinnans.png"><img src="previews/herpetotheres-cachinnans.webp" height="100" alt=""></a> <a href="illustrations/herpetotheres-cachinnans-2.png"><img src="previews/herpetotheres-cachinnans-2.webp" height="100" alt=""></a> | <i>Herpetotheres cachinnans</i><br>Halcón Reidor<br>Laughing Falcon |
+| <a href="illustrations/hydroprogne-caspia.png"><img src="previews/hydroprogne-caspia.webp" height="100" alt=""></a> <a href="illustrations/hydroprogne-caspia-2.png"><img src="previews/hydroprogne-caspia-2.webp" height="100" alt=""></a> | <i>Hydroprogne caspia</i><br>Pagaza Piquirroja<br>Caspian Tern |
 | <a href="illustrations/lepidocolaptes-souleyetii.png"><img src="previews/lepidocolaptes-souleyetii.webp" height="100" alt=""></a> <a href="illustrations/lepidocolaptes-souleyetii-2.png"><img src="previews/lepidocolaptes-souleyetii-2.webp" height="100" alt=""></a> | <i>Lepidocolaptes souleyetii</i><br>Trepatroncos Cabecirrayado<br>Streak-headed Woodcreeper |
 | <a href="illustrations/leptotila-verreauxi.png"><img src="previews/leptotila-verreauxi.webp" height="100" alt=""></a> <a href="illustrations/leptotila-verreauxi-2.png"><img src="previews/leptotila-verreauxi-2.webp" height="100" alt=""></a> | <i>Leptotila verreauxi</i><br>Paloma Montaraz Común<br>White-tipped Dove |
 | <a href="illustrations/lophostrix-cristata.png"><img src="previews/lophostrix-cristata.webp" height="100" alt=""></a> <a href="illustrations/lophostrix-cristata-2.png"><img src="previews/lophostrix-cristata-2.webp" height="100" alt=""></a> | <i>Lophostrix cristata</i><br>Búho Corniblanco<br>Crested Owl |
