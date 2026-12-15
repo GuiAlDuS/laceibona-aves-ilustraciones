@@ -67,7 +67,7 @@ the gallery.
 ## Galería · Gallery
 
 <!-- gallery: written by tools/actualizar.py -->
-62 especies, 123 ilustraciones · 62 species, 123 illustrations
+63 especies, 125 ilustraciones · 63 species, 125 illustrations
 
 | | |
 |---|---|
@@ -115,6 +115,7 @@ the gallery.
 | <a href="illustrations/myiarchus-tuberculifer.png"><img src="previews/myiarchus-tuberculifer.webp" height="100" alt=""></a> <a href="illustrations/myiarchus-tuberculifer-2.png"><img src="previews/myiarchus-tuberculifer-2.webp" height="100" alt=""></a> | <i>Myiarchus tuberculifer</i><br>Copetón Capirotado<br>Dusky-capped Flycatcher |
 | <a href="illustrations/myiodynastes-maculatus.png"><img src="previews/myiodynastes-maculatus.webp" height="100" alt=""></a> <a href="illustrations/myiodynastes-maculatus-2.png"><img src="previews/myiodynastes-maculatus-2.webp" height="100" alt=""></a> | <i>Myiodynastes maculatus</i><br>Bienteveo Rayado<br>Streaked Flycatcher |
 | <a href="illustrations/myiozetetes-similis.png"><img src="previews/myiozetetes-similis.webp" height="100" alt=""></a> <a href="illustrations/myiozetetes-similis-2.png"><img src="previews/myiozetetes-similis-2.webp" height="100" alt=""></a> | <i>Myiozetetes similis</i><br>Bienteveo Sociable<br>Social Flycatcher |
+| <a href="illustrations/notharchus-hyperrhynchus.png"><img src="previews/notharchus-hyperrhynchus.webp" height="100" alt=""></a> <a href="illustrations/notharchus-hyperrhynchus-2.png"><img src="previews/notharchus-hyperrhynchus-2.webp" height="100" alt=""></a> | <i>Notharchus hyperrhynchus</i><br>Buco Picogordo Occidental<br>White-necked Puffbird |
 | <a href="illustrations/nyctibius-grandis.png"><img src="previews/nyctibius-grandis.webp" height="100" alt=""></a> <a href="illustrations/nyctibius-grandis-2.png"><img src="previews/nyctibius-grandis-2.webp" height="100" alt=""></a> | <i>Nyctibius grandis</i><br>Nictibio Grande<br>Great Potoo |
 | <a href="illustrations/nyctidromus-albicollis.png"><img src="previews/nyctidromus-albicollis.webp" height="100" alt=""></a> <a href="illustrations/nyctidromus-albicollis-2.png"><img src="previews/nyctidromus-albicollis-2.webp" height="100" alt=""></a> | <i>Nyctidromus albicollis</i><br>Chotacabras Pauraque<br>Common Pauraque |
 | <a href="illustrations/pachysylvia-decurtata.png"><img src="previews/pachysylvia-decurtata.webp" height="100" alt=""></a> <a href="illustrations/pachysylvia-decurtata-2.png"><img src="previews/pachysylvia-decurtata-2.webp" height="100" alt=""></a> | <i>Pachysylvia decurtata</i><br>Verdillo Menor<br>Lesser Greenlet |
