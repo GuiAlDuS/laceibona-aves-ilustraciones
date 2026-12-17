@@ -67,7 +67,7 @@ the gallery.
 ## Galería · Gallery
 
 <!-- gallery: written by tools/actualizar.py -->
-64 especies, 127 ilustraciones · 64 species, 127 illustrations
+65 especies, 129 ilustraciones · 65 species, 129 illustrations
 
 | | |
 |---|---|
@@ -93,6 +93,7 @@ the gallery.
 | <a href="illustrations/crypturellus-soui.png"><img src="previews/crypturellus-soui.webp" height="100" alt=""></a> <a href="illustrations/crypturellus-soui-2.png"><img src="previews/crypturellus-soui-2.webp" height="100" alt=""></a> | <i>Crypturellus soui</i><br>Tinamú Chico<br>Little Tinamou |
 | <a href="illustrations/dromococcyx-phasianellus.png"><img src="previews/dromococcyx-phasianellus.webp" height="100" alt=""></a> <a href="illustrations/dromococcyx-phasianellus-2.png"><img src="previews/dromococcyx-phasianellus-2.webp" height="100" alt=""></a> | <i>Dromococcyx phasianellus</i><br>Cuclillo Faisán<br>Pheasant Cuckoo |
 | <a href="illustrations/dryocopus-lineatus.png"><img src="previews/dryocopus-lineatus.webp" height="100" alt=""></a> <a href="illustrations/dryocopus-lineatus-2.png"><img src="previews/dryocopus-lineatus-2.webp" height="100" alt=""></a> | <i>Dryocopus lineatus</i><br>Picamaderos Listado<br>Lineated Woodpecker |
+| <a href="illustrations/electron-platyrhynchum.png"><img src="previews/electron-platyrhynchum.webp" height="100" alt=""></a> <a href="illustrations/electron-platyrhynchum-2.png"><img src="previews/electron-platyrhynchum-2.webp" height="100" alt=""></a> | <i>Electron platyrhynchum</i><br>Momoto Picoancho<br>Broad-billed Motmot |
 | <a href="illustrations/empidonax-flaviventris.png"><img src="previews/empidonax-flaviventris.webp" height="100" alt=""></a> <a href="illustrations/empidonax-flaviventris-2.png"><img src="previews/empidonax-flaviventris-2.webp" height="100" alt=""></a> | <i>Empidonax flaviventris</i><br>Mosquero Ventriamarillo<br>Yellow-bellied Flycatcher |
 | <a href="illustrations/eumomota-superciliosa.png"><img src="previews/eumomota-superciliosa.webp" height="100" alt=""></a> <a href="illustrations/eumomota-superciliosa-2.png"><img src="previews/eumomota-superciliosa-2.webp" height="100" alt=""></a> | <i>Eumomota superciliosa</i><br>Momoto Cejiazul<br>Turquoise-browed Motmot |
 | <a href="illustrations/euphonia-affinis.png"><img src="previews/euphonia-affinis.webp" height="100" alt=""></a> <a href="illustrations/euphonia-affinis-2.png"><img src="previews/euphonia-affinis-2.webp" height="100" alt=""></a> | <i>Euphonia affinis</i><br>Eufonia Matorralera<br>Scrub Euphonia |
