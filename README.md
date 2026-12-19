@@ -67,7 +67,7 @@ the gallery.
 ## Galería · Gallery
 
 <!-- gallery: written by tools/actualizar.py -->
-66 especies, 131 ilustraciones · 66 species, 131 illustrations
+67 especies, 133 ilustraciones · 67 species, 133 illustrations
 
 | | |
 |---|---|
@@ -110,6 +110,7 @@ the gallery.
 | <a href="illustrations/megascops-cooperi.png"><img src="previews/megascops-cooperi.webp" height="100" alt=""></a> <a href="illustrations/megascops-cooperi-2.png"><img src="previews/megascops-cooperi-2.webp" height="100" alt=""></a> | <i>Megascops cooperi</i><br>Autillo de Manglar<br>Pacific Screech-Owl |
 | <a href="illustrations/melanerpes-hoffmannii.png"><img src="previews/melanerpes-hoffmannii.webp" height="100" alt=""></a> <a href="illustrations/melanerpes-hoffmannii-2.png"><img src="previews/melanerpes-hoffmannii-2.webp" height="100" alt=""></a> | <i>Melanerpes hoffmannii</i><br>Carpintero de Hoffmann<br>Hoffmann's Woodpecker |
 | <a href="illustrations/melanerpes-rubricapillus.png"><img src="previews/melanerpes-rubricapillus.webp" height="100" alt=""></a> <a href="illustrations/melanerpes-rubricapillus-2.png"><img src="previews/melanerpes-rubricapillus-2.webp" height="100" alt=""></a> | <i>Melanerpes rubricapillus</i><br>Carpintero Coronirrojo<br>Red-crowned Woodpecker |
+| <a href="illustrations/mesembrinibis-cayennensis.png"><img src="previews/mesembrinibis-cayennensis.webp" height="100" alt=""></a> <a href="illustrations/mesembrinibis-cayennensis-2.png"><img src="previews/mesembrinibis-cayennensis-2.webp" height="100" alt=""></a> | <i>Mesembrinibis cayennensis</i><br>Ibis Verde<br>Green Ibis |
 | <a href="illustrations/micrastur-semitorquatus.png"><img src="previews/micrastur-semitorquatus.webp" height="100" alt=""></a> <a href="illustrations/micrastur-semitorquatus-2.png"><img src="previews/micrastur-semitorquatus-2.webp" height="100" alt=""></a> | <i>Micrastur semitorquatus</i><br>Halcón Montés Collarejo<br>Collared Forest-Falcon |
 | <a href="illustrations/momotus-lessonii.png"><img src="previews/momotus-lessonii.webp" height="100" alt=""></a> <a href="illustrations/momotus-lessonii-2.png"><img src="previews/momotus-lessonii-2.webp" height="100" alt=""></a> | <i>Momotus lessonii</i><br>Momoto Diademado<br>Lesson's Motmot |
 | <a href="illustrations/myiarchus-nuttingi.png"><img src="previews/myiarchus-nuttingi.webp" height="100" alt=""></a> <a href="illustrations/myiarchus-nuttingi-2.png"><img src="previews/myiarchus-nuttingi-2.webp" height="100" alt=""></a> | <i>Myiarchus nuttingi</i><br>Copetón de Nutting<br>Nutting's Flycatcher |
