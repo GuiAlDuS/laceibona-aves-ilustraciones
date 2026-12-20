@@ -67,12 +67,13 @@ the gallery.
 ## Galería · Gallery
 
 <!-- gallery: written by tools/actualizar.py -->
-67 especies, 133 ilustraciones · 67 species, 133 illustrations
+69 especies, 137 ilustraciones · 69 species, 137 illustrations
 
 | | |
 |---|---|
 | <a href="illustrations/amazona-albifrons.png"><img src="previews/amazona-albifrons.webp" height="100" alt=""></a> <a href="illustrations/amazona-albifrons-2.png"><img src="previews/amazona-albifrons-2.webp" height="100" alt=""></a> | <i>Amazona albifrons</i><br>Amazona Frentialba<br>White-fronted Parrot |
 | <a href="illustrations/amazona-auropalliata.png"><img src="previews/amazona-auropalliata.webp" height="100" alt=""></a> <a href="illustrations/amazona-auropalliata-2.png"><img src="previews/amazona-auropalliata-2.webp" height="100" alt=""></a> | <i>Amazona auropalliata</i><br>Amazona Nuquigualda<br>Yellow-naped Parrot |
+| <a href="illustrations/antrostomus-rufus.png"><img src="previews/antrostomus-rufus.webp" height="100" alt=""></a> <a href="illustrations/antrostomus-rufus-2.png"><img src="previews/antrostomus-rufus-2.webp" height="100" alt=""></a> | <i>Antrostomus rufus</i><br>Chotacabras Colorado<br>Rufous Nightjar |
 | <a href="illustrations/ara-macao.png"><img src="previews/ara-macao.webp" height="100" alt=""></a> <a href="illustrations/ara-macao-2.png"><img src="previews/ara-macao-2.webp" height="100" alt=""></a> | <i>Ara macao</i><br>Guacamayo Macao<br>Scarlet Macaw |
 | <a href="illustrations/aulacorhynchus-prasinus.png"><img src="previews/aulacorhynchus-prasinus.webp" height="100" alt=""></a> <a href="illustrations/aulacorhynchus-prasinus-2.png"><img src="previews/aulacorhynchus-prasinus-2.webp" height="100" alt=""></a> | <i>Aulacorhynchus prasinus</i><br>Tucanete Esmeralda<br>Northern Emerald-Toucanet |
 | <a href="illustrations/baryphthengus-martii.png"><img src="previews/baryphthengus-martii.webp" height="100" alt=""></a> <a href="illustrations/baryphthengus-martii-2.png"><img src="previews/baryphthengus-martii-2.webp" height="100" alt=""></a> | <i>Baryphthengus martii</i><br>Momoto Yeruvá Occidental<br>Rufous Motmot |
@@ -138,4 +139,5 @@ the gallery.
 | <a href="illustrations/turdus-grayi.png"><img src="previews/turdus-grayi.webp" height="100" alt=""></a> <a href="illustrations/turdus-grayi-2.png"><img src="previews/turdus-grayi-2.webp" height="100" alt=""></a> | <i>Turdus grayi</i><br>Zorzal Pardo<br>Clay-colored Thrush |
 | <a href="illustrations/tyrannus-melancholicus.png"><img src="previews/tyrannus-melancholicus.webp" height="100" alt=""></a> <a href="illustrations/tyrannus-melancholicus-2.png"><img src="previews/tyrannus-melancholicus-2.webp" height="100" alt=""></a> | <i>Tyrannus melancholicus</i><br>Tirano Melancólico<br>Tropical Kingbird |
 | <a href="illustrations/tyto-alba-2.png"><img src="previews/tyto-alba-2.webp" height="100" alt=""></a> | <i>Tyto alba</i><br>Lechuza Común<br>Barn Owl |
+| <a href="illustrations/zonotrichia-capensis.png"><img src="previews/zonotrichia-capensis.webp" height="100" alt=""></a> <a href="illustrations/zonotrichia-capensis-2.png"><img src="previews/zonotrichia-capensis-2.webp" height="100" alt=""></a> | <i>Zonotrichia capensis</i><br>Chingolo Común<br>Rufous-collared Sparrow |
 <!-- /gallery -->
