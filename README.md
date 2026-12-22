@@ -67,7 +67,7 @@ the gallery.
 ## Galería · Gallery
 
 <!-- gallery: written by tools/actualizar.py -->
-69 especies, 137 ilustraciones · 69 species, 137 illustrations
+70 especies, 139 ilustraciones · 70 species, 139 illustrations
 
 | | |
 |---|---|
@@ -92,6 +92,7 @@ the gallery.
 | <a href="illustrations/contopus-cinereus.png"><img src="previews/contopus-cinereus.webp" height="100" alt=""></a> <a href="illustrations/contopus-cinereus-2.png"><img src="previews/contopus-cinereus-2.webp" height="100" alt=""></a> | <i>Contopus cinereus</i><br>Pibí Tropical<br>Tropical Pewee |
 | <a href="illustrations/contopus-sordidulus.png"><img src="previews/contopus-sordidulus.webp" height="100" alt=""></a> <a href="illustrations/contopus-sordidulus-2.png"><img src="previews/contopus-sordidulus-2.webp" height="100" alt=""></a> | <i>Contopus sordidulus</i><br>Pibí Occidental<br>Western Wood-Pewee |
 | <a href="illustrations/crypturellus-soui.png"><img src="previews/crypturellus-soui.webp" height="100" alt=""></a> <a href="illustrations/crypturellus-soui-2.png"><img src="previews/crypturellus-soui-2.webp" height="100" alt=""></a> | <i>Crypturellus soui</i><br>Tinamú Chico<br>Little Tinamou |
+| <a href="illustrations/dives-dives.png"><img src="previews/dives-dives.webp" height="100" alt=""></a> <a href="illustrations/dives-dives-2.png"><img src="previews/dives-dives-2.webp" height="100" alt=""></a> | <i>Dives dives</i><br>Zanate Cantor<br>Melodious Blackbird |
 | <a href="illustrations/dromococcyx-phasianellus.png"><img src="previews/dromococcyx-phasianellus.webp" height="100" alt=""></a> <a href="illustrations/dromococcyx-phasianellus-2.png"><img src="previews/dromococcyx-phasianellus-2.webp" height="100" alt=""></a> | <i>Dromococcyx phasianellus</i><br>Cuclillo Faisán<br>Pheasant Cuckoo |
 | <a href="illustrations/dryocopus-lineatus.png"><img src="previews/dryocopus-lineatus.webp" height="100" alt=""></a> <a href="illustrations/dryocopus-lineatus-2.png"><img src="previews/dryocopus-lineatus-2.webp" height="100" alt=""></a> | <i>Dryocopus lineatus</i><br>Picamaderos Listado<br>Lineated Woodpecker |
 | <a href="illustrations/electron-platyrhynchum.png"><img src="previews/electron-platyrhynchum.webp" height="100" alt=""></a> <a href="illustrations/electron-platyrhynchum-2.png"><img src="previews/electron-platyrhynchum-2.webp" height="100" alt=""></a> | <i>Electron platyrhynchum</i><br>Momoto Picoancho<br>Broad-billed Motmot |
